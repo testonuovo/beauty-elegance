@@ -54,4 +54,8 @@ https://github.com/testonuovo/beauty-elegance
 
 👨‍💻 Autore
 
-Progetto realizzato da Oreste De Chiara
+Progetto realizzato da Oreste De Chiara.
+
+Sviluppo web con HTML5, CSS3 e JavaScript.
+
+Beauty Elegance – Eleganza, bellezza e benessere online.
