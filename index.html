@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Beauty Elegance | Centro Estetico</title>
+
+<style>
+
+/* IMPOSTAZIONI GENERALI */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5eee7;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #493b35;
+}
+
+h1 {
+    color: #9b765b;
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+    color: #9b765b;
+}
+
+/* IMMAGINE PRINCIPALE */
+
+.hero {
+    text-align: center;
+    padding: 20px;
+}
+
+.hero img {
+    width: 80%;
+    max-width: 700px;
+    border-radius: 12px;
+}
+
+/* MENU */
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    background-color: #b99b83;
+}
+
+li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #493b35;
+}
+
+/* PULSANTE */
+
+button {
+    display: block;
+    margin: 25px auto;
+    padding: 14px 28px;
+    color: white;
+    background-color: #9b765b;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #493b35;
+    transform: scale(1.05);
+}
+
+/* HOMEPAGE */
+
+#home {
+    text-align: center;
+    padding: 25px;
+}
+
+/* CONTENITORE GRID */
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* SCHEDE */
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* IMMAGINI DELLE SCHEDE */
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.card:hover img {
+    transform: scale(1.03);
+}
+
+/* GALLERIA */
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 1000px;
+    padding: 25px;
+    margin: auto;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+    background-color: white;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+/* VIDEO */
+
+.video-container-vertical {
+    width: 100%;
+    max-width: 400px;
+    aspect-ratio: 9 / 16;
+    margin: 30px auto;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.video-container-vertical iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* RESPONSIVE TABLET */
+
+@media screen and (max-width: 768px) {
+
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* RESPONSIVE SMARTPHONE */
+
+@media screen and (max-width: 500px) {
+
+    .container,
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    li {
+        margin: 8px;
+    }
+
+    .hero img {
+        width: 100%;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Beauty Elegance</h1>
+
+<div class="hero">
+    <img src="https://i.ibb.co/Rk8S6shw/sito.jpg"
+         alt="Centro estetico Beauty Elegance">
+</div>
+
+<!-- MENU DI NAVIGAZIONE -->
+
+<ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#trattamenti">Trattamenti</a></li>
+    <li><a href="#galleria">Galleria</a></li>
+    <li><a href="#contatti">Contatti</a></li>
+</ul>
+
+<!-- HOMEPAGE -->
+
+<section id="home">
+
+    <h2>Benvenuti in Beauty Elegance</h2>
+
+    <p>
+        Da noi troverai esperienza, qualità e professionalità
+        al servizio della bellezza e del benessere.
+    </p>
+
+    <button type="button"
+    onclick="document.getElementById('trattamenti').scrollIntoView({behavior:'smooth'})">
+        Scopri i trattamenti
+    </button>
+
+</section>
+
+<!-- TRATTAMENTI -->
+
+<section id="trattamenti">
+
+    <h2>I nostri trattamenti</h2>
+
+    <div class="container">
+
+        <div class="card">
+
+            <img src="https://i.ibb.co/PsB94sSG/viso.webp"
+                 alt="Trattamenti viso">
+
+            <h3>Trattamenti viso</h3>
+
+            <p>
+                Trattamenti dedicati alla bellezza
+                e alla cura del viso.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://i.ibb.co/rf1mLf4J/corpo.jpg"
+                 alt="Trattamento corpo">
+
+            <h3>Trattamenti corpo</h3>
+
+            <p>
+                Percorsi benessere per il relax
+                e la cura del corpo.
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <img src="https://i.ibb.co/vxrJbwg5/manicure.avif"
+                 alt="Manicure">
+
+            <h3>Manicure e pedicure</h3>
+
+            <p>
+                Servizi professionali per la cura
+                delle mani e dei piedi.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GALLERIA -->
+
+<section id="galleria">
+
+    <h2>La nostra galleria</h2>
+
+    <div class="gallery-container">
+
+        <div class="gallery-item">
+            <!-- Inserire qui la prima immagine -->
+        </div>
+
+        <div class="gallery-item">
+            <!-- Inserire qui la seconda immagine -->
+        </div>
+
+        <div class="gallery-item">
+            <!-- Inserire qui la terza immagine -->
+        </div>
+
+        <div class="gallery-item">
+            <!-- Inserire qui la quarta immagine -->
+        </div>
+
+    </div>
+
+    <h2>Scopri Beauty Elegance</h2>
+
+    <p style="text-align:center;">
+        Lasciati conquistare dal mondo della bellezza e del benessere.
+    </p>
+
+    <div class="video-container-vertical">
+
+        <iframe
+            src="https://www.youtube-nocookie.com/embed/0oYd20TeBnc"
+            title="Video promozionale Beauty Elegance"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+        </iframe>
+
+    </div>
+
+</section>
+
+<!-- CONTATTI -->
+
+<section id="contatti">
+
+    <h2>Contattaci</h2>
+
+    <p style="text-align:center;">
+        Siamo a tua disposizione per informazioni e prenotazioni.
+    </p>
+
+</section>
+
+</body>
+</html>
