@@ -6,11 +6,11 @@
 
     <title>Beauty Elegance | Centro Estetico</title>
 
-    <meta name="description" content="Beauty Elegance: trattamenti viso, corpo, manicure e benessere. Scopri i nostri servizi e lasciati coccolare.">
+    <meta name="description" content="Beauty Elegance: trattamenti viso, corpo, manicure, pedicure e benessere. Scopri i nostri servizi e lasciati coccolare.">
 
     <meta name="theme-color" content="#f5eee7">
 
-    <!-- Google Analytics 4 -->
+    <!-- GOOGLE ANALYTICS 4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-MFJK4JQ4HL"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
@@ -24,7 +24,9 @@
     </script>
 
     <style>
+
         /* RESET GENERALE */
+
         * {
             box-sizing: border-box;
             margin: 0;
@@ -62,10 +64,12 @@
 
         section {
             padding: 55px 20px;
-            scroll-margin-top: 30px;
+            scroll-margin-top: 70px;
         }
 
+
         /* HEADER */
+
         header {
             text-align: center;
             padding: 25px 20px;
@@ -90,7 +94,9 @@
             box-shadow: 0 4px 12px rgba(0,0,0,0.12);
         }
 
+
         /* MENU */
+
         nav {
             background: #765345;
             padding: 14px 10px;
@@ -101,12 +107,14 @@
 
         nav ul {
             list-style: none;
-            text-align: center;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 8px 15px;
         }
 
         nav li {
-            display: inline-block;
-            margin: 5px 12px;
+            margin: 3px;
         }
 
         nav a {
@@ -120,7 +128,9 @@
             color: #f0cbb5;
         }
 
+
         /* PULSANTI */
+
         .btn {
             display: inline-block;
             background: #765345;
@@ -139,7 +149,9 @@
             transform: translateY(-2px);
         }
 
+
         /* HOME */
+
         #home {
             text-align: center;
             padding: 60px 20px;
@@ -150,10 +162,12 @@
             margin: 15px auto 25px;
         }
 
+
         /* TRATTAMENTI */
+
         .container {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
+            grid-template-columns: repeat(4, 1fr);
             gap: 25px;
             max-width: 1200px;
             margin: auto;
@@ -184,7 +198,9 @@
             margin-bottom: 10px;
         }
 
+
         /* GALLERIA */
+
         .gallery-container {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -212,7 +228,9 @@
             transform: scale(1.05);
         }
 
+
         /* VIDEO ORIGINALE */
+
         .video-container-vertical {
             max-width: 400px;
             aspect-ratio: 9 / 16;
@@ -228,7 +246,9 @@
             border: none;
         }
 
-        /* VIDEO E GALLERY */
+
+        /* VIDEO E FOTO */
+
         #media {
             text-align: center;
         }
@@ -306,7 +326,9 @@
             margin-top: 12px;
         }
 
+
         /* CONTATTI */
+
         #contatti {
             text-align: center;
             background: #eadbd0;
@@ -323,7 +345,9 @@
             text-decoration: none;
         }
 
+
         /* FOOTER */
+
         footer {
             background: #765345;
             color: white;
@@ -335,7 +359,9 @@
             margin: 0;
         }
 
+
         /* TORNA SU */
+
         #back-to-top {
             position: fixed;
             bottom: 20px;
@@ -356,11 +382,18 @@
             background: #493b35;
         }
 
+
         /* TABLET */
-        @media (max-width: 768px) {
+
+        @media (max-width: 900px) {
+
             .container {
                 grid-template-columns: repeat(2, 1fr);
             }
+
+        }
+
+        @media (max-width: 768px) {
 
             .media-video-container {
                 grid-template-columns: 1fr;
@@ -370,18 +403,25 @@
             header h1 {
                 font-size: 30px;
             }
+
         }
 
+
         /* SMARTPHONE */
+
         @media (max-width: 500px) {
+
             .container,
             .gallery-container,
             .media-gallery {
                 grid-template-columns: 1fr;
             }
 
-            nav li {
-                margin: 5px 7px;
+            nav ul {
+                gap: 6px 12px;
+            }
+
+            nav a {
                 font-size: 14px;
             }
 
@@ -396,26 +436,37 @@
             header h1 {
                 font-size: 27px;
             }
+
         }
+
     </style>
 </head>
 
+
 <body>
 
+
     <!-- HEADER -->
+
     <header>
         <h1>Beauty Elegance</h1>
         <p>La bellezza incontra il benessere</p>
     </header>
 
+
     <!-- IMMAGINE PRINCIPALE -->
+
     <div class="hero">
+
         <img
             src="https://i.ibb.co/Rk8S6shw/sito.jpg"
             alt="Centro estetico Beauty Elegance">
+
     </div>
 
+
     <!-- MENU -->
+
     <nav>
         <ul>
             <li><a href="#home">Home</a></li>
@@ -426,8 +477,11 @@
         </ul>
     </nav>
 
+
     <!-- HOME -->
+
     <section id="home">
+
         <h2>Benvenuti in Beauty Elegance</h2>
 
         <p>
@@ -439,15 +493,23 @@
         <a href="#trattamenti" class="btn">
             Scopri i trattamenti
         </a>
+
     </section>
 
+
     <!-- TRATTAMENTI -->
+
     <section id="trattamenti">
+
         <h2>I nostri trattamenti</h2>
 
         <div class="container">
 
+
+            <!-- VISO -->
+
             <div class="card">
+
                 <img
                     src="https://i.ibb.co/PsB94sSG/viso.webp"
                     alt="Trattamento viso">
@@ -458,9 +520,14 @@
                     Cura e luminosità per una pelle sempre fresca
                     e radiosa.
                 </p>
+
             </div>
 
+
+            <!-- CORPO -->
+
             <div class="card">
+
                 <img
                     src="https://i.ibb.co/rf1mLf4J/corpo.jpg"
                     alt="Trattamento corpo">
@@ -470,9 +537,14 @@
                 <p>
                     Relax e benessere per prenderti cura del tuo corpo.
                 </p>
+
             </div>
 
+
+            <!-- MANICURE -->
+
             <div class="card">
+
                 <img
                     src="https://i.ibb.co/vxrJbwg5/manicure.avif"
                     alt="Trattamento manicure">
@@ -482,65 +554,98 @@
                 <p>
                     Mani curate e dettagli che fanno la differenza.
                 </p>
+
+            </div>
+
+
+            <!-- PEDICURE -->
+
+            <div class="card">
+
+                <img
+                    src="https://placehold.co/800x600/f5eee7/765345?text=Pedicure"
+                    alt="Trattamento pedicure">
+
+                <h3>Pedicure</h3>
+
+                <p>
+                    Cura e bellezza dei piedi per una piacevole
+                    sensazione di benessere.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- GALLERIA -->
+
+    <section id="galleria">
+
+        <h2>La nostra Galleria</h2>
+
+        <div class="gallery-container">
+
+            <div class="gallery-item">
+                <img
+                    src="https://i.ibb.co/Nd0sLXyX/foto1.jpg"
+                    alt="Ambiente Beauty Elegance"
+                    loading="lazy">
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://i.ibb.co/hR6y37D1/foto2.jpg"
+                    alt="Trattamento estetico"
+                    loading="lazy">
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://i.ibb.co/1tPPQTHG/foto3.jpg"
+                    alt="Servizio estetico"
+                    loading="lazy">
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://i.ibb.co/Cs5HyWcH/foto4.jpg"
+                    alt="Benessere e bellezza"
+                    loading="lazy">
             </div>
 
         </div>
+
+
+        <h2 style="margin-top: 50px;">
+            Scopri Beauty Elegance
+        </h2>
+
+        <p style="text-align: center;">
+            Un'esperienza di bellezza e relax.
+        </p>
+
+
+        <div class="video-container-vertical">
+
+            <iframe
+                loading="lazy"
+                src="https://www.youtube-nocookie.com/embed/0oYd20TeBnc"
+                title="Video promozionale Beauty Elegance"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
     </section>
 
-    <!-- GALLERIA -->
-<section id="galleria">
-
-    <h2>La nostra Galleria</h2>
-
-    <div class="gallery-container">
-
-        <div class="gallery-item">
-            <img
-                src="https://i.ibb.co/Nd0sLXyX/foto1.jpg"
-                alt="Ambiente Beauty Elegance">
-        </div>
-
-        <div class="gallery-item">
-            <img
-                src="https://i.ibb.co/hR6y37D1/foto2.jpg"
-                alt="Trattamento estetico">
-        </div>
-
-        <div class="gallery-item">
-            <img
-                src="https://i.ibb.co/1tPPQTHG/foto3.jpg"
-                alt="Servizio estetico">
-        </div>
-
-        <div class="gallery-item">
-            <img
-                src="https://i.ibb.co/Cs5HyWcH/foto4.jpg"
-                alt="Benessere e bellezza">
-        </div>
-
-    </div>
-
-    <h2 style="margin-top: 50px;">
-        Scopri Beauty Elegance
-    </h2>
-
-    <p style="text-align: center;">
-        Un'esperienza di bellezza e relax.
-    </p>
-
-    <div class="video-container-vertical">
-
-        <iframe
-            src="https://www.youtube-nocookie.com/embed/0oYd20TeBnc"
-            title="Video promozionale Beauty Elegance"
-            allowfullscreen>
-        </iframe>
-
-    </div>
-
-</section>
 
     <!-- VIDEO E FOTO AGGIUNTIVI -->
+
     <section id="media">
 
         <h2>Video e Foto</h2>
@@ -550,12 +655,14 @@
             dal mondo Beauty Elegance.
         </p>
 
+
         <div class="media-video-container">
 
             <div class="media-video">
 
                 <iframe
                     class="vertical"
+                    loading="lazy"
                     src="https://www.youtube-nocookie.com/embed/2mhacbWtmbc"
                     title="Beauty Elegance - Relax e Benessere"
                     allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -568,30 +675,45 @@
 
         </div>
 
+
         <div class="media-gallery">
+
+
+            <!-- FOTO VISO -->
 
             <div class="media-photo">
 
-                <img src="https://i.ibb.co/dsbFXTtV/viso.webp" alt="viso" border="0"></a>
+                <img
+                    src="https://i.ibb.co/dsbFXTtV/viso.webp"
+                    alt="Trattamento viso e cura della pelle"
+                    loading="lazy">
 
                 <h3>Benessere e Bellezza</h3>
 
             </div>
 
+
+            <!-- FOTO MANICURE -->
+
             <div class="media-photo">
-            
-            <img src="https://i.ibb.co/bgHWRXh9/manicure.avif" alt="manicure" border="0"></a>
-                
+
+                <img
+                    src="https://i.ibb.co/bgHWRXh9/manicure.avif"
+                    alt="Manicure e cura delle mani"
+                    loading="lazy">
 
                 <h3>Cura dei dettagli</h3>
 
             </div>
 
+
         </div>
 
     </section>
 
+
     <!-- CONTATTI -->
+
     <section id="contatti">
 
         <h2>Contattaci</h2>
@@ -603,48 +725,86 @@
                 Contattaci!
             </p>
 
-            <p>Email: <a href="mailto:info@beautyelegance-demo.it">info@beautyelegance-demo.it</a></p>
+            <p>
+                Email:
+                <a href="mailto:info@beautyelegance-demo.it">
+                    info@beautyelegance-demo.it
+                </a>
+            </p>
 
-<p>Telefono: <a href="tel:+390890001234">+39 089 000 1234</a></p>
+            <p>
+                Telefono:
+                <a href="tel:+390890001234">
+                    +39 089 000 1234
+                </a>
+            </p>
 
-<p>Indirizzo: Via Roma 25, 84121 Salerno (SA)</p>
+            <p>
+                Indirizzo: Via Roma 25, 84121 Salerno (SA)
+            </p>
+
+            <p>
+                <small>
+                    Contatti e indirizzo sono dati dimostrativi.
+                </small>
+            </p>
 
         </div>
 
     </section>
 
+
     <!-- FOOTER -->
+
     <footer>
+
         <p>
             &copy; 2026 Beauty Elegance - Tutti i diritti riservati.
         </p>
+
     </footer>
 
+
     <!-- PULSANTE TORNA SU -->
+
     <button id="back-to-top" aria-label="Torna all'inizio">
         ↑
     </button>
 
+
     <!-- JAVASCRIPT -->
+
     <script>
 
         const backToTop = document.getElementById("back-to-top");
 
+
+        // MOSTRA O NASCONDE IL PULSANTE
+
         window.addEventListener("scroll", function() {
 
             if (window.scrollY > 300) {
+
                 backToTop.style.display = "block";
+
             } else {
+
                 backToTop.style.display = "none";
+
             }
 
         });
 
+
+        // TORNA ALL'INIZIO DELLA PAGINA
+
         backToTop.addEventListener("click", function() {
 
             window.scrollTo({
+
                 top: 0,
                 behavior: "smooth"
+
             });
 
         });
