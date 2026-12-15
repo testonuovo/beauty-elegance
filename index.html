@@ -1,542 +1,664 @@
 <!DOCTYPE html>
 <html lang="it">
-
 <head>
-  <!-- Google Analytics 4 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-MFJK4JQ4HL"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-MFJK4JQ4HL');
-</script>  
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Beauty Elegance | Centro Estetico</title>
+    <title>Beauty Elegance | Centro Estetico</title>
 
-<style>
+    <meta name="description" content="Beauty Elegance: trattamenti viso, corpo, manicure e benessere. Scopri i nostri servizi e lasciati coccolare.">
 
-/* IMPOSTAZIONI GENERALI */
+    <meta name="theme-color" content="#f5eee7">
 
-* {
-    box-sizing: border-box;
-}
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MFJK4JQ4HL"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
 
-body {
-    background-color: #f5eee7;
-    font-family: Arial, sans-serif;
-    margin: 0;
-    color: #493b35;
-}
+        function gtag() {
+            dataLayer.push(arguments);
+        }
 
-h1 {
-    color: #9b765b;
-    text-align: center;
-}
+        gtag('js', new Date());
+        gtag('config', 'G-MFJK4JQ4HL');
+    </script>
 
-h2 {
-    text-align: center;
-    color: #9b765b;
-}
+    <style>
+        /* RESET GENERALE */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-/* IMMAGINE PRINCIPALE */
+        html {
+            scroll-behavior: smooth;
+        }
 
-.hero {
-    text-align: center;
-    padding: 20px;
-}
+        body {
+            background: #f5eee7;
+            font-family: Arial, sans-serif;
+            color: #493b35;
+            line-height: 1.6;
+        }
 
-.hero img {
-    width: 80%;
-    max-width: 700px;
-    border-radius: 12px;
-}
+        img {
+            max-width: 100%;
+        }
 
-/* MENU */
+        h1, h2, h3 {
+            color: #765345;
+        }
 
-ul {
-    list-style: none;
-    margin: 0;
-    padding: 20px;
-    text-align: center;
-    background-color: #b99b83;
-}
+        h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            font-size: 30px;
+        }
 
-li {
-    display: inline-block;
-    margin: 0 15px;
-}
+        p {
+            margin-bottom: 15px;
+        }
 
-a {
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-}
+        section {
+            padding: 55px 20px;
+            scroll-margin-top: 30px;
+        }
 
-a:hover {
-    color: #493b35;
-}
+        /* HEADER */
+        header {
+            text-align: center;
+            padding: 25px 20px;
+        }
 
-/* PULSANTE */
+        header h1 {
+            font-size: 38px;
+            letter-spacing: 2px;
+        }
 
-button {
-    display: block;
-    margin: 25px auto;
-    padding: 14px 28px;
-    color: white;
-    background-color: #9b765b;
-    border: none;
-    border-radius: 25px;
-    cursor: pointer;
-    font-size: 16px;
-    transition: 0.3s;
-}
+        .hero {
+            text-align: center;
+            padding: 10px 20px 30px;
+        }
 
-button:hover {
-    background-color: #493b35;
-    transform: scale(1.05);
-}
+        .hero img {
+            width: 80%;
+            max-width: 700px;
+            border-radius: 12px;
+            display: block;
+            margin: auto;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+        }
 
-/* HOMEPAGE */
+        /* MENU */
+        nav {
+            background: #765345;
+            padding: 14px 10px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
 
-#home {
-    text-align: center;
-    padding: 25px;
-}
+        nav ul {
+            list-style: none;
+            text-align: center;
+        }
 
-/* CONTENITORE GRID */
+        nav li {
+            display: inline-block;
+            margin: 5px 12px;
+        }
 
-.container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    padding: 25px;
-    max-width: 1200px;
-    margin: auto;
-}
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
 
-/* SCHEDE */
+        nav a:hover {
+            color: #f0cbb5;
+        }
 
-.card {
-    background-color: white;
-    padding: 20px;
-    border-radius: 15px;
-    text-align: center;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-    transition: 0.3s;
-}
+        /* PULSANTI */
+        .btn {
+            display: inline-block;
+            background: #765345;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 30px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
 
-.card:hover {
-    transform: translateY(-5px);
-}
+        .btn:hover {
+            background: #493b35;
+            transform: translateY(-2px);
+        }
 
-/* IMMAGINI DELLE SCHEDE */
+        /* HOME */
+        #home {
+            text-align: center;
+            padding: 60px 20px;
+        }
 
-.card img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 10px;
-    transition: 0.4s;
-}
+        #home p {
+            max-width: 700px;
+            margin: 15px auto 25px;
+        }
 
-.card:hover img {
-    transform: scale(1.03);
-}
+        /* TRATTAMENTI */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            max-width: 1200px;
+            margin: auto;
+        }
 
-/* GALLERIA */
+        .card {
+            background: white;
+            padding: 18px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+            text-align: center;
+            transition: transform 0.3s;
+        }
 
-.gallery-container {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-    max-width: 1000px;
-    padding: 25px;
-    margin: auto;
-}
+        .card:hover {
+            transform: translateY(-5px);
+        }
 
-.gallery-item {
-    overflow: hidden;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.10);
-    background-color: white;
-}
+        .card img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 12px;
+        }
 
-.gallery-item img {
-    width: 100%;
-    height: 280px;
-    object-fit: cover;
-    display: block;
-    transition: 0.4s;
-}
+        .card h3 {
+            margin-bottom: 10px;
+        }
 
-.gallery-item:hover img {
-    transform: scale(1.05);
-}
+        /* GALLERIA */
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            max-width: 1000px;
+            margin: auto;
+        }
 
-/* VIDEO */
+        .gallery-item {
+            background: white;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+        }
 
-.video-container-vertical {
-    width: 100%;
-    max-width: 400px;
-    aspect-ratio: 9 / 16;
-    margin: 30px auto;
-    overflow: hidden;
-    border-radius: 15px;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-}
+        .gallery-item img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s;
+        }
 
-.video-container-vertical iframe {
-    width: 100%;
-    height: 100%;
-    border: none;
-}
+        .gallery-item img:hover {
+            transform: scale(1.05);
+        }
 
-/* RESPONSIVE TABLET */
+        /* VIDEO ORIGINALE */
+        .video-container-vertical {
+            max-width: 400px;
+            aspect-ratio: 9 / 16;
+            margin: 30px auto;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+        }
 
-@media screen and (max-width: 768px) {
+        .video-container-vertical iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
 
-    .container {
-        grid-template-columns: repeat(2, 1fr);
-    }
+        /* VIDEO E GALLERY */
+        #media {
+            text-align: center;
+        }
 
-}
+        .media-description {
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
 
-/* RESPONSIVE SMARTPHONE */
+        .media-video-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            max-width: 1000px;
+            margin: auto;
+            align-items: start;
+        }
 
-@media screen and (max-width: 500px) {
+        .media-video {
+            background: white;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+        }
 
-    .container,
-    .gallery-container {
-        grid-template-columns: 1fr;
-    }
+        .media-video iframe {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border: none;
+            border-radius: 10px;
+            display: block;
+        }
 
-    li {
-        margin: 8px;
-    }
+        .media-video iframe.vertical {
+            width: 100%;
+            max-width: 320px;
+            aspect-ratio: 9 / 16;
+            margin: auto;
+        }
 
-    .hero img {
-        width: 100%;
-    }
+        .media-video h3 {
+            margin-top: 12px;
+        }
 
-}
-/* SEZIONE VIDEO E GALLERY */
+        .media-gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            max-width: 1000px;
+            margin: 35px auto 0;
+        }
 
-#media {
-  padding: 40px 20px;
-  text-align: center;
-}
+        .media-photo {
+            background: white;
+            padding: 12px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+            overflow: hidden;
+        }
 
-.media-description {
-  margin-bottom: 30px;
-}
+        .media-photo img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 10px;
+            display: block;
+            transition: transform 0.4s;
+        }
 
-.media-video-container {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 25px;
-  max-width: 1000px;
-  margin: auto;
-}
+        .media-photo img:hover {
+            transform: scale(1.05);
+        }
 
-.media-video {
-  background: white;
-  padding: 15px;
-  border-radius: 12px;
-  box-shadow: 0 3px 10px rgba(0,0,0,0.12);
-}
+        .media-photo h3 {
+            margin-top: 12px;
+        }
 
-.media-video iframe {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  border: none;
-  border-radius: 10px;
-}
+        /* CONTATTI */
+        #contatti {
+            text-align: center;
+            background: #eadbd0;
+        }
 
-.media-gallery {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 25px;
-  max-width: 1000px;
-  margin: 35px auto 0;
-}
+        .contact-info {
+            max-width: 600px;
+            margin: auto;
+        }
 
-.media-photo {
-  background: white;
-  padding: 12px;
-  border-radius: 12px;
-  box-shadow: 0 3px 10px rgba(0,0,0,0.12);
-  overflow: hidden;
-}
+        .contact-info a {
+            color: #765345;
+            font-weight: bold;
+            text-decoration: none;
+        }
 
-.media-photo img {
-  width: 100%;
-  height: 260px;
-  object-fit: cover;
-  border-radius: 10px;
-  transition: transform 0.4s;
-}
+        /* FOOTER */
+        footer {
+            background: #765345;
+            color: white;
+            text-align: center;
+            padding: 22px 15px;
+        }
 
-.media-photo img:hover {
-  transform: scale(1.05);
-}
+        footer p {
+            margin: 0;
+        }
 
-@media (max-width: 600px) {
-  .media-video-container,
-  .media-gallery {
-    grid-template-columns: 1fr;
-  }
-}
-.media-video iframe {
-    display: block;
-    aspect-ratio: 16 / 9;
-}  
-</style>
+        /* TORNA SU */
+        #back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #765345;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 45px;
+            height: 45px;
+            font-size: 22px;
+            cursor: pointer;
+            display: none;
+            z-index: 99;
+        }
+
+        #back-to-top:hover {
+            background: #493b35;
+        }
+
+        /* TABLET */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .media-video-container {
+                grid-template-columns: 1fr;
+                max-width: 500px;
+            }
+
+            header h1 {
+                font-size: 30px;
+            }
+        }
+
+        /* SMARTPHONE */
+        @media (max-width: 500px) {
+            .container,
+            .gallery-container,
+            .media-gallery {
+                grid-template-columns: 1fr;
+            }
+
+            nav li {
+                margin: 5px 7px;
+                font-size: 14px;
+            }
+
+            .hero img {
+                width: 100%;
+            }
+
+            h2 {
+                font-size: 25px;
+            }
+
+            header h1 {
+                font-size: 27px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-<h1>Beauty Elegance</h1>
+    <!-- HEADER -->
+    <header>
+        <h1>Beauty Elegance</h1>
+        <p>La bellezza incontra il benessere</p>
+    </header>
 
-<div class="hero">
-    <img src="https://i.ibb.co/Rk8S6shw/sito.jpg"
-         alt="Centro estetico Beauty Elegance">
-</div>
-
-<!-- MENU DI NAVIGAZIONE -->
-
-<ul>
-    <li><a href="#home">Home</a></li>
-    <li><a href="#trattamenti">Trattamenti</a></li>
-    <li><a href="#galleria">Galleria</a></li>
-    <li><a href="#contatti">Contatti</a></li>
-    <li><a href="#media">Video e Foto</a></li>  
-</ul>
-
-<!-- HOMEPAGE -->
-
-<section id="home">
-
-    <h2>Benvenuti in Beauty Elegance</h2>
-
-    <p>
-        Da noi troverai esperienza, qualità e professionalità
-        al servizio della bellezza e del benessere.
-    </p>
-
-    <button type="button"
-    onclick="document.getElementById('trattamenti').scrollIntoView({behavior:'smooth'})">
-        Scopri i trattamenti
-    </button>
-
-</section>
-
-<!-- TRATTAMENTI -->
-
-<section id="trattamenti">
-
-    <h2>I nostri trattamenti</h2>
-
-    <div class="container">
-
-        <div class="card">
-
-            <img src="https://i.ibb.co/PsB94sSG/viso.webp"
-                 alt="Trattamenti viso">
-
-            <h3>Trattamenti viso</h3>
-
-            <p>
-                Trattamenti dedicati alla bellezza
-                e alla cura del viso.
-            </p>
-
-        </div>
-
-        <div class="card">
-
-            <img src="https://i.ibb.co/rf1mLf4J/corpo.jpg"
-                 alt="Trattamento corpo">
-
-            <h3>Trattamenti corpo</h3>
-
-            <p>
-                Percorsi benessere per il relax
-                e la cura del corpo.
-            </p>
-
-        </div>
-
-        <div class="card">
-
-            <img src="https://i.ibb.co/vxrJbwg5/manicure.avif"
-                 alt="Manicure">
-
-            <h3>Manicure e pedicure</h3>
-
-            <p>
-                Servizi professionali per la cura
-                delle mani e dei piedi.
-            </p>
-
-        </div>
-
+    <!-- IMMAGINE PRINCIPALE -->
+    <div class="hero">
+        <img
+            src="https://i.ibb.co/Rk8S6shw/sito.jpg"
+            alt="Centro estetico Beauty Elegance">
     </div>
 
-</section>
+    <!-- MENU -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#trattamenti">Trattamenti</a></li>
+            <li><a href="#galleria">Galleria</a></li>
+            <li><a href="#media">Video e Foto</a></li>
+            <li><a href="#contatti">Contatti</a></li>
+        </ul>
+    </nav>
 
-<!-- GALLERIA -->
+    <!-- HOME -->
+    <section id="home">
+        <h2>Benvenuti in Beauty Elegance</h2>
 
-<section id="galleria">
+        <p>
+            Regalati un momento speciale dedicato alla tua bellezza
+            e al tuo benessere. Scopri i nostri trattamenti e lasciati
+            coccolare in un ambiente accogliente e rilassante.
+        </p>
 
-    <h2>La nostra galleria</h2>
+        <a href="#trattamenti" class="btn">
+            Scopri i trattamenti
+        </a>
+    </section>
 
-    <div class="gallery-container">
+    <!-- TRATTAMENTI -->
+    <section id="trattamenti">
+        <h2>I nostri trattamenti</h2>
 
-        <div class="gallery-item">
-            <!-- Inserire qui la prima immagine -->
-        </div>
+        <div class="container">
 
-        <div class="gallery-item">
-            <!-- Inserire qui la seconda immagine -->
-        </div>
+            <div class="card">
+                <img
+                    src="https://i.ibb.co/PsB94sSG/viso.webp"
+                    alt="Trattamento viso">
 
-        <div class="gallery-item">
-            <!-- Inserire qui la terza immagine -->
-        </div>
+                <h3>Trattamenti Viso</h3>
 
-        <div class="gallery-item">
-            <!-- Inserire qui la quarta immagine -->
-        </div>
+                <p>
+                    Cura e luminosità per una pelle sempre fresca
+                    e radiosa.
+                </p>
+            </div>
 
-    </div>
+            <div class="card">
+                <img
+                    src="https://i.ibb.co/rf1mLf4J/corpo.jpg"
+                    alt="Trattamento corpo">
 
-    <h2>Scopri Beauty Elegance</h2>
+                <h3>Trattamenti Corpo</h3>
 
-    <p style="text-align:center;">
-        Lasciati conquistare dal mondo della bellezza e del benessere.
-    </p>
+                <p>
+                    Relax e benessere per prenderti cura del tuo corpo.
+                </p>
+            </div>
 
-    <div class="video-container-vertical">
+            <div class="card">
+                <img
+                    src="https://i.ibb.co/vxrJbwg5/manicure.avif"
+                    alt="Trattamento manicure">
 
-        <iframe
-            src="https://www.youtube-nocookie.com/embed/0oYd20TeBnc"
-            title="Video promozionale Beauty Elegance"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen>
-        </iframe>
+                <h3>Manicure</h3>
 
-    </div>
-
-</section>
-<!-- VIDEO E GALLERY -->
-
-<section id="media">
-
-    <h2>Video e Gallery</h2>
-
-    <p class="media-description">
-        Scopri i nostri trattamenti e lasciati ispirare
-        dal mondo Beauty Elegance.
-    </p>
-
-    <div class="media-video-container">
-
-        <!-- VIDEO YOUTUBE SHORTS -->
-
-        <div class="media-video">
-
-            <iframe
-                src="https://www.youtube-nocookie.com/embed/2mhacbWtmbc"
-                title="Beauty Elegance - Relax e Benessere"
-                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowfullscreen>
-            </iframe>
-
-            <h3>Relax e Benessere</h3>
+                <p>
+                    Mani curate e dettagli che fanno la differenza.
+                </p>
+            </div>
 
         </div>
+    </section>
 
-        <!-- SECONDO VIDEO DIMOSTRATIVO -->
+    <!-- GALLERIA -->
+    <section id="galleria">
+        <h2>La nostra Galleria</h2>
 
-        <div class="media-video">
+        <div class="gallery-container">
 
+            <div class="gallery-item">
+                <img
+                    src="https://placehold.co/600x400/f5eee7/493b35?text=Beauty+Elegance+1"
+                    alt="Ambiente Beauty Elegance">
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://placehold.co/600x400/e8d8cc/493b35?text=Beauty+Elegance+2"
+                    alt="Trattamento estetico">
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://placehold.co/600x400/f5eee7/493b35?text=Beauty+Elegance+3"
+                    alt="Servizio estetico">
+            </div>
+
+            <div class="gallery-item">
+                <img
+                    src="https://placehold.co/600x400/e8d8cc/493b35?text=Beauty+Elegance+4"
+                    alt="Benessere e bellezza">
+            </div>
+
+        </div>
+
+        <h2 style="margin-top: 50px;">
+            Scopri Beauty Elegance
+        </h2>
+
+        <p style="text-align: center;">
+            Un'esperienza di bellezza e relax.
+        </p>
+
+        <div class="video-container-vertical">
             <iframe
                 src="https://www.youtube-nocookie.com/embed/0oYd20TeBnc"
-                title="Beauty Elegance - Video promozionale"
+                title="Video promozionale Beauty Elegance"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowfullscreen>
             </iframe>
+        </div>
+    </section>
 
-            <h3>Il mondo Beauty Elegance</h3>
+    <!-- VIDEO E FOTO AGGIUNTIVI -->
+    <section id="media">
+
+        <h2>Video e Foto</h2>
+
+        <p class="media-description">
+            Scopri i nostri trattamenti e lasciati ispirare
+            dal mondo Beauty Elegance.
+        </p>
+
+        <div class="media-video-container">
+
+            <div class="media-video">
+
+                <iframe
+                    class="vertical"
+                    src="https://www.youtube-nocookie.com/embed/2mhacbWtmbc"
+                    title="Beauty Elegance - Relax e Benessere"
+                    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+
+                <h3>Relax e Benessere</h3>
+
+            </div>
 
         </div>
 
-    </div>
+        <div class="media-gallery">
 
-    <!-- FOTO DIMOSTRATIVE -->
+            <div class="media-photo">
 
-    <div class="media-gallery">
+                <img
+                    src="https://placehold.co/600x400/f5eee7/493b35?text=Foto+Viso"
+                    alt="Trattamento viso">
 
-        <div class="media-photo">
+                <h3>Benessere e Bellezza</h3>
 
-            <img src="https://placehold.co/600x400/f5eee7/493b35?text=Foto+Viso"
-                 alt="Trattamento viso">
+            </div>
 
-            <h3>Benessere e Bellezza</h3>
+            <div class="media-photo">
+
+                <img
+                    src="https://placehold.co/600x400/e8d8cc/493b35?text=Foto+Manicure"
+                    alt="Trattamento manicure">
+
+                <h3>Cura dei dettagli</h3>
+
+            </div>
 
         </div>
 
-        <div class="media-photo">
+    </section>
 
-            <img src="https://placehold.co/600x400/e8d8cc/493b35?text=Foto+Manicure"
-                 alt="Trattamento manicure">
+    <!-- CONTATTI -->
+    <section id="contatti">
 
-            <h3>Cura dei dettagli</h3>
+        <h2>Contattaci</h2>
+
+        <div class="contact-info">
+
+            <p>
+                Vuoi maggiori informazioni sui nostri trattamenti?
+                Contattaci!
+            </p>
+
+            <p>
+                Email:
+                <a href="mailto:info@example.com">
+                    info@example.com
+                </a>
+            </p>
+
+            <p>
+                Telefono: <strong>Inserire numero telefonico</strong>
+            </p>
+
+            <p>
+                Indirizzo: <strong>Inserire indirizzo del centro</strong>
+            </p>
 
         </div>
 
-    </div>
+    </section>
 
-</section>
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            &copy; 2026 Beauty Elegance - Tutti i diritti riservati.
+        </p>
+    </footer>
 
-  <!-- FOTO DIMOSTRATIVE -->
-  <div class="media-gallery">
+    <!-- PULSANTE TORNA SU -->
+    <button id="back-to-top" aria-label="Torna all'inizio">
+        ↑
+    </button>
 
-    <div class="media-photo">
-      <img src="https://placehold.co/600x400/f5eee7/493b35?text=Foto+Viso"
-           alt="Foto dimostrativa trattamento viso">
-      <h3>Benessere e Bellezza</h3>
-    </div>
+    <!-- JAVASCRIPT -->
+    <script>
 
-    <div class="media-photo">
-      <img src="https://placehold.co/600x400/e8d8cc/493b35?text=Foto+Manicure"
-           alt="Foto dimostrativa manicure">
-      <h3>Cura dei dettagli</h3>
-    </div>
+        const backToTop = document.getElementById("back-to-top");
 
-  </div>
-</section>
-<div class="media-video">
-  <iframe
-    src="https://www.youtube-nocookie.com/embed/2mhacbWtmbc"
-    title="Beauty Elegance - Video promozionale"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    allowfullscreen>
-  </iframe>
-  <h3>Beauty Elegance – Relax e Benessere</h3>
-</div>  
-<!-- CONTATTI -->
+        window.addEventListener("scroll", function() {
 
-<section id="contatti">
+            if (window.scrollY > 300) {
+                backToTop.style.display = "block";
+            } else {
+                backToTop.style.display = "none";
+            }
 
-    <h2>Contattaci</h2>
+        });
 
-    <p style="text-align:center;">
-        Siamo a tua disposizione per informazioni e prenotazioni.
-    </p>
+        backToTop.addEventListener("click", function() {
 
-</section>
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+        });
+
+    </script>
 
 </body>
 </html>
