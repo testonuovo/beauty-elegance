@@ -221,7 +221,73 @@ button:hover {
     }
 
 }
+/* SEZIONE VIDEO E GALLERY */
 
+#media {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.media-description {
+  margin-bottom: 30px;
+}
+
+.media-video-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.media-video {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+}
+
+.media-video iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+  border-radius: 10px;
+}
+
+.media-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  max-width: 1000px;
+  margin: 35px auto 0;
+}
+
+.media-photo {
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+  overflow: hidden;
+}
+
+.media-photo img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.4s;
+}
+
+.media-photo img:hover {
+  transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+  .media-video-container,
+  .media-gallery {
+    grid-template-columns: 1fr;
+  }
+}
 </style>
 </head>
 
@@ -359,7 +425,55 @@ button:hover {
     </div>
 
 </section>
+!-- VIDEO E GALLERY -->
+<section id="media">
+  <h2>Video e Gallery</h2>
+  <p class="media-description">
+    Scopri i nostri trattamenti e lasciati ispirare
+    dal mondo Beauty Elegance.
+  </p>
 
+  <div class="media-video-container">
+
+    <!-- Video dimostrativo 1 -->
+    <div class="media-video">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/VIDEO_ID_1"
+        title="Trattamento viso"
+        allowfullscreen>
+      </iframe>
+      <h3>Trattamento Viso</h3>
+    </div>
+
+    <!-- Video dimostrativo 2 -->
+    <div class="media-video">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/VIDEO_ID_2"
+        title="Trattamento corpo"
+        allowfullscreen>
+      </iframe>
+      <h3>Trattamento Corpo</h3>
+    </div>
+
+  </div>
+
+  <!-- FOTO DIMOSTRATIVE -->
+  <div class="media-gallery">
+
+    <div class="media-photo">
+      <img src="https://placehold.co/600x400/f5eee7/493b35?text=Foto+Viso"
+           alt="Foto dimostrativa trattamento viso">
+      <h3>Benessere e Bellezza</h3>
+    </div>
+
+    <div class="media-photo">
+      <img src="https://placehold.co/600x400/e8d8cc/493b35?text=Foto+Manicure"
+           alt="Foto dimostrativa manicure">
+      <h3>Cura dei dettagli</h3>
+    </div>
+
+  </div>
+</section>
 <!-- CONTATTI -->
 
 <section id="contatti">
