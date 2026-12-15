@@ -8,9 +8,10 @@
 
     <meta name="description" content="Beauty Elegance: trattamenti viso, corpo, manicure, pedicure e benessere. Scopri i nostri servizi e lasciati coccolare.">
 
-    <meta name="theme-color" content="#f5eee7">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#765345">
 
-    <!-- GOOGLE ANALYTICS 4 -->
+    <!-- Google Analytics 4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-MFJK4JQ4HL"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
@@ -24,269 +25,250 @@
     </script>
 
     <style>
-
         /* RESET GENERALE */
 
         * {
-            box-sizing: border-box;
             margin: 0;
             padding: 0;
+            box-sizing: border-box;
         }
 
         html {
             scroll-behavior: smooth;
+            scroll-padding-top: 85px;
         }
 
         body {
-            background: #f5eee7;
             font-family: Arial, sans-serif;
+            background-color: #f5eee7;
             color: #493b35;
             line-height: 1.6;
         }
 
         img {
             max-width: 100%;
+            display: block;
         }
 
         h1, h2, h3 {
             color: #765345;
         }
 
-        h2 {
-            text-align: center;
-            margin-bottom: 25px;
-            font-size: 30px;
-        }
-
-        p {
-            margin-bottom: 15px;
-        }
-
         section {
             padding: 55px 20px;
-            scroll-margin-top: 70px;
+            text-align: center;
         }
 
+        section h2 {
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
 
         /* HEADER */
 
         header {
+            background-color: #765345;
+            color: white;
+            padding: 25px 15px;
             text-align: center;
-            padding: 25px 20px;
         }
 
         header h1 {
-            font-size: 38px;
+            color: white;
+            font-size: 34px;
             letter-spacing: 2px;
         }
 
+        header p {
+            margin-top: 5px;
+            font-size: 15px;
+        }
+
+        /* MENU */
+
+        nav {
+            background-color: #493b35;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            list-style: none;
+        }
+
+        nav a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 18px;
+            transition: background-color 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #9b7765;
+        }
+
+        /* HERO */
+
         .hero {
+            padding: 45px 20px;
             text-align: center;
-            padding: 10px 20px 30px;
         }
 
         .hero img {
             width: 80%;
             max-width: 700px;
-            border-radius: 12px;
-            display: block;
             margin: auto;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
         }
 
+        /* PRESENTAZIONE */
 
-        /* MENU */
-
-        nav {
-            background: #765345;
-            padding: 14px 10px;
-            position: sticky;
-            top: 0;
-            z-index: 100;
+        .intro {
+            max-width: 850px;
+            margin: auto;
         }
 
-        nav ul {
-            list-style: none;
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 8px 15px;
+        .intro p {
+            margin: 15px 0;
         }
 
-        nav li {
-            margin: 3px;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            font-weight: bold;
-            transition: color 0.3s;
-        }
-
-        nav a:hover {
-            color: #f0cbb5;
-        }
-
-
-        /* PULSANTI */
-
-        .btn {
+        .main-button {
             display: inline-block;
-            background: #765345;
+            margin-top: 20px;
+            padding: 13px 25px;
+            background-color: #765345;
             color: white;
-            padding: 12px 25px;
-            border-radius: 30px;
             text-decoration: none;
-            border: none;
-            cursor: pointer;
-            font-weight: bold;
-            transition: 0.3s;
+            border-radius: 25px;
+            transition: background-color 0.3s;
         }
 
-        .btn:hover {
-            background: #493b35;
-            transform: translateY(-2px);
+        .main-button:hover {
+            background-color: #493b35;
         }
-
-
-        /* HOME */
-
-        #home {
-            text-align: center;
-            padding: 60px 20px;
-        }
-
-        #home p {
-            max-width: 700px;
-            margin: 15px auto 25px;
-        }
-
 
         /* TRATTAMENTI */
 
+        #trattamenti {
+            background-color: #eee2d8;
+        }
+
         .container {
+            max-width: 1150px;
+            margin: 30px auto 0;
             display: grid;
             grid-template-columns: repeat(4, 1fr);
             gap: 25px;
-            max-width: 1200px;
-            margin: auto;
         }
 
         .card {
-            background: white;
-            padding: 18px;
+            background-color: white;
             border-radius: 12px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
-            text-align: center;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.10);
             transition: transform 0.3s;
         }
 
         .card:hover {
-            transform: translateY(-5px);
+            transform: translateY(-6px);
         }
 
         .card img {
             width: 100%;
             height: 210px;
             object-fit: cover;
-            border-radius: 10px;
-            margin-bottom: 12px;
+        }
+
+        .card-content {
+            padding: 20px;
         }
 
         .card h3 {
             margin-bottom: 10px;
         }
 
-
         /* GALLERIA */
 
         .gallery-container {
+            max-width: 1000px;
+            margin: 30px auto 0;
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 25px;
-            max-width: 1000px;
-            margin: auto;
+            gap: 20px;
         }
 
-        .gallery-item {
-            background: white;
-            overflow: hidden;
-            border-radius: 12px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
-        }
-
-        .gallery-item img {
+        .gallery-container img {
             width: 100%;
             height: 280px;
             object-fit: cover;
-            display: block;
-            transition: transform 0.4s;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+            transition: transform 0.3s;
         }
 
-        .gallery-item img:hover {
-            transform: scale(1.05);
+        .gallery-container img:hover {
+            transform: scale(1.02);
         }
 
-
-        /* VIDEO ORIGINALE */
+        /* VIDEO GALLERIA */
 
         .video-container-vertical {
             max-width: 400px;
-            aspect-ratio: 9 / 16;
             margin: 30px auto;
-            overflow: hidden;
-            border-radius: 12px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+            aspect-ratio: 9 / 16;
         }
 
         .video-container-vertical iframe {
             width: 100%;
             height: 100%;
             border: none;
+            border-radius: 12px;
         }
 
-
-        /* VIDEO E FOTO */
+        /* VIDEO E FOTO AGGIUNTIVI */
 
         #media {
-            text-align: center;
+            background-color: #eee2d8;
         }
 
         .media-description {
-            max-width: 700px;
-            margin: 0 auto 30px;
+            margin-bottom: 25px;
         }
 
         .media-video-container {
+            max-width: 850px;
+            margin: 30px auto;
             display: grid;
-            grid-template-columns: repeat(2, 1fr);
+            grid-template-columns: 1fr;
             gap: 25px;
-            max-width: 1000px;
-            margin: auto;
-            align-items: start;
         }
 
         .media-video {
-            background: white;
+            background-color: white;
             padding: 15px;
             border-radius: 12px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.10);
         }
 
         .media-video iframe {
             width: 100%;
             aspect-ratio: 16 / 9;
             border: none;
-            border-radius: 10px;
-            display: block;
+            border-radius: 8px;
         }
 
         .media-video iframe.vertical {
-            width: 100%;
+            display: block;
             max-width: 320px;
-            aspect-ratio: 9 / 16;
             margin: auto;
+            aspect-ratio: 9 / 16;
         }
 
         .media-video h3 {
@@ -294,157 +276,167 @@
         }
 
         .media-gallery {
+            max-width: 1000px;
+            margin: 35px auto 0;
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 25px;
-            max-width: 1000px;
-            margin: 35px auto 0;
         }
 
         .media-photo {
-            background: white;
+            background-color: white;
             padding: 12px;
             border-radius: 12px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.12);
-            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.10);
         }
 
         .media-photo img {
             width: 100%;
             height: 260px;
             object-fit: cover;
-            border-radius: 10px;
-            display: block;
-            transition: transform 0.4s;
-        }
-
-        .media-photo img:hover {
-            transform: scale(1.05);
+            border-radius: 8px;
         }
 
         .media-photo h3 {
             margin-top: 12px;
         }
 
+        @media (min-width: 501px) {
+            .media-photo:last-child {
+                grid-column: 1 / -1;
+                max-width: 487px;
+                width: 100%;
+                justify-self: center;
+            }
+        }
 
         /* CONTATTI */
 
         #contatti {
-            text-align: center;
-            background: #eadbd0;
+            background-color: #f5eee7;
         }
 
-        .contact-info {
-            max-width: 600px;
+        .contact-content {
+            max-width: 650px;
             margin: auto;
         }
 
-        .contact-info a {
+        .contact-content p {
+            margin: 12px 0;
+        }
+
+        .contact-content a {
             color: #765345;
-            font-weight: bold;
             text-decoration: none;
         }
 
+        .contact-content a:hover {
+            text-decoration: underline;
+        }
 
         /* FOOTER */
 
         footer {
-            background: #765345;
+            background-color: #493b35;
             color: white;
             text-align: center;
             padding: 22px 15px;
         }
 
         footer p {
-            margin: 0;
+            font-size: 14px;
         }
-
 
         /* TORNA SU */
 
-        #back-to-top {
+        #backToTop {
             position: fixed;
             bottom: 20px;
             right: 20px;
-            background: #765345;
-            color: white;
-            border: none;
-            border-radius: 50%;
             width: 45px;
             height: 45px;
+            border: none;
+            border-radius: 50%;
+            background-color: #765345;
+            color: white;
             font-size: 22px;
             cursor: pointer;
             display: none;
-            z-index: 99;
+            z-index: 999;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
         }
 
-        #back-to-top:hover {
-            background: #493b35;
+        #backToTop:hover {
+            background-color: #493b35;
         }
 
-
-        /* TABLET */
+        /* RESPONSIVE TABLET */
 
         @media (max-width: 900px) {
-
             .container {
                 grid-template-columns: repeat(2, 1fr);
             }
-
         }
 
-        @media (max-width: 768px) {
-
-            .media-video-container {
-                grid-template-columns: 1fr;
-                max-width: 500px;
-            }
-
-            header h1 {
-                font-size: 30px;
-            }
-
-        }
-
-
-        /* SMARTPHONE */
+        /* RESPONSIVE MOBILE */
 
         @media (max-width: 500px) {
 
-            .container,
-            .gallery-container,
-            .media-gallery {
-                grid-template-columns: 1fr;
+            header h1 {
+                font-size: 27px;
             }
 
             nav ul {
-                gap: 6px 12px;
+                flex-direction: column;
             }
 
             nav a {
-                font-size: 14px;
+                padding: 10px;
+                width: 100%;
+                text-align: center;
             }
 
             .hero img {
                 width: 100%;
             }
 
-            h2 {
+            section {
+                padding: 40px 15px;
+            }
+
+            section h2 {
                 font-size: 25px;
             }
 
-            header h1 {
-                font-size: 27px;
+            .container {
+                grid-template-columns: 1fr;
             }
 
-        }
+            .gallery-container {
+                grid-template-columns: 1fr;
+            }
 
+            .gallery-container img {
+                height: 240px;
+            }
+
+            .media-gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .media-photo:last-child {
+                grid-column: auto;
+                max-width: none;
+            }
+
+            .media-photo img {
+                height: 230px;
+            }
+        }
     </style>
 </head>
 
-
 <body>
-
 
     <!-- HEADER -->
 
@@ -453,19 +445,7 @@
         <p>La bellezza incontra il benessere</p>
     </header>
 
-
-    <!-- IMMAGINE PRINCIPALE -->
-
-    <div class="hero">
-
-        <img
-            src="https://i.ibb.co/Rk8S6shw/sito.jpg"
-            alt="Centro estetico Beauty Elegance">
-
-    </div>
-
-
-    <!-- MENU -->
+    <!-- MENU DI NAVIGAZIONE -->
 
     <nav>
         <ul>
@@ -477,25 +457,34 @@
         </ul>
     </nav>
 
+    <!-- IMMAGINE PRINCIPALE -->
 
-    <!-- HOME -->
+    <div class="hero" id="home">
+        <img
+            src="https://i.ibb.co/Rk8S6shw/sito.jpg"
+            alt="Centro estetico Beauty Elegance">
+    </div>
 
-    <section id="home">
+    <!-- PRESENTAZIONE -->
 
+    <section class="intro">
         <h2>Benvenuti in Beauty Elegance</h2>
 
         <p>
-            Regalati un momento speciale dedicato alla tua bellezza
-            e al tuo benessere. Scopri i nostri trattamenti e lasciati
-            coccolare in un ambiente accogliente e rilassante.
+            Prendersi cura di sé è il primo passo per sentirsi bene.
+            Beauty Elegance è uno spazio dedicato alla bellezza,
+            al relax e al benessere della persona.
         </p>
 
-        <a href="#trattamenti" class="btn">
+        <p>
+            Scopri i nostri trattamenti e lasciati accompagnare
+            in un'esperienza di bellezza e armonia.
+        </p>
+
+        <a href="#trattamenti" class="main-button">
             Scopri i trattamenti
         </a>
-
     </section>
-
 
     <!-- TRATTAMENTI -->
 
@@ -503,83 +492,75 @@
 
         <h2>I nostri trattamenti</h2>
 
+        <p>
+            Soluzioni dedicate alla cura del viso, del corpo
+            e della bellezza quotidiana.
+        </p>
+
         <div class="container">
 
-
-            <!-- VISO -->
-
             <div class="card">
-
                 <img
                     src="https://i.ibb.co/PsB94sSG/viso.webp"
-                    alt="Trattamento viso">
+                    alt="Trattamento estetico viso"
+                    loading="lazy">
 
-                <h3>Trattamenti Viso</h3>
-
-                <p>
-                    Cura e luminosità per una pelle sempre fresca
-                    e radiosa.
-                </p>
-
+                <div class="card-content">
+                    <h3>Trattamenti Viso</h3>
+                    <p>
+                        Percorsi dedicati alla cura della pelle
+                        e alla luminosità del viso.
+                    </p>
+                </div>
             </div>
 
-
-            <!-- CORPO -->
-
             <div class="card">
-
                 <img
                     src="https://i.ibb.co/rf1mLf4J/corpo.jpg"
-                    alt="Trattamento corpo">
+                    alt="Trattamento estetico corpo"
+                    loading="lazy">
 
-                <h3>Trattamenti Corpo</h3>
-
-                <p>
-                    Relax e benessere per prenderti cura del tuo corpo.
-                </p>
-
+                <div class="card-content">
+                    <h3>Trattamenti Corpo</h3>
+                    <p>
+                        Momenti di relax e benessere dedicati
+                        alla cura del corpo.
+                    </p>
+                </div>
             </div>
 
-
-            <!-- MANICURE -->
-
             <div class="card">
-
                 <img
                     src="https://i.ibb.co/vxrJbwg5/manicure.avif"
-                    alt="Trattamento manicure">
+                    alt="Manicure e cura delle mani"
+                    loading="lazy">
 
-                <h3>Manicure</h3>
-
-                <p>
-                    Mani curate e dettagli che fanno la differenza.
-                </p>
-
+                <div class="card-content">
+                    <h3>Manicure</h3>
+                    <p>
+                        Cura delle mani e delle unghie
+                        per un risultato elegante.
+                    </p>
+                </div>
             </div>
-
-
-            <!-- PEDICURE -->
 
             <div class="card">
-
                 <img
-                    src="https://placehold.co/800x600/f5eee7/765345?text=Pedicure"
-                    alt="Trattamento pedicure">
+                    src="https://i.ibb.co/5hghk2rD/pedicure.jpg"
+                    alt="Pedicure e cura dei piedi"
+                    loading="lazy">
 
-                <h3>Pedicure</h3>
-
-                <p>
-                    Cura e bellezza dei piedi per una piacevole
-                    sensazione di benessere.
-                </p>
-
+                <div class="card-content">
+                    <h3>Pedicure</h3>
+                    <p>
+                        Trattamenti dedicati alla cura
+                        e al benessere dei piedi.
+                    </p>
+                </div>
             </div>
 
-
         </div>
-
     </section>
-
 
     <!-- GALLERIA -->
 
@@ -587,55 +568,44 @@
 
         <h2>La nostra Galleria</h2>
 
+        <p>
+            Alcuni momenti e dettagli del mondo Beauty Elegance.
+        </p>
+
         <div class="gallery-container">
 
-            <div class="gallery-item">
-                <img
-                    src="https://i.ibb.co/Nd0sLXyX/foto1.jpg"
-                    alt="Ambiente Beauty Elegance"
-                    loading="lazy">
-            </div>
+            <img
+                src="https://i.ibb.co/dsbFXTtV/viso.webp"
+                alt="Trattamento viso Beauty Elegance"
+                loading="lazy">
 
-            <div class="gallery-item">
-                <img
-                    src="https://i.ibb.co/hR6y37D1/foto2.jpg"
-                    alt="Trattamento estetico"
-                    loading="lazy">
-            </div>
+            <img
+                src="https://i.ibb.co/bgHWRXh9/manicure.avif"
+                alt="Trattamento manicure"
+                loading="lazy">
 
-            <div class="gallery-item">
-                <img
-                    src="https://i.ibb.co/1tPPQTHG/foto3.jpg"
-                    alt="Servizio estetico"
-                    loading="lazy">
-            </div>
+            <img
+                src="https://i.ibb.co/5hghk2rD/pedicure.jpg"
+                alt="Trattamento pedicure"
+                loading="lazy">
 
-            <div class="gallery-item">
-                <img
-                    src="https://i.ibb.co/Cs5HyWcH/foto4.jpg"
-                    alt="Benessere e bellezza"
-                    loading="lazy">
-            </div>
+            <img
+                src="https://i.ibb.co/rf1mLf4J/corpo.jpg"
+                alt="Trattamento benessere corpo"
+                loading="lazy">
 
         </div>
 
-
-        <h2 style="margin-top: 50px;">
-            Scopri Beauty Elegance
-        </h2>
-
-        <p style="text-align: center;">
-            Un'esperienza di bellezza e relax.
-        </p>
-
+        <!-- VIDEO PROMOZIONALE -->
 
         <div class="video-container-vertical">
 
             <iframe
-                loading="lazy"
                 src="https://www.youtube-nocookie.com/embed/0oYd20TeBnc"
                 title="Video promozionale Beauty Elegance"
+                loading="lazy"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
                 allowfullscreen>
             </iframe>
 
@@ -643,89 +613,38 @@
 
     </section>
 
-
     <!-- VIDEO E FOTO AGGIUNTIVI -->
 
-    <!-- VIDEO E FOTO AGGIUNTIVI -->
+    <section id="media">
 
-<section id="media">
+        <h2>Video e Foto</h2>
 
-    <h2>Video e Foto</h2>
+        <p class="media-description">
+            Scopri i nostri trattamenti e lasciati ispirare
+            dal mondo Beauty Elegance.
+        </p>
 
-    <p class="media-description">
-        Scopri i nostri trattamenti e lasciati ispirare
-        dal mondo Beauty Elegance.
-    </p>
+        <div class="media-video-container">
 
-    <div class="media-video-container">
+            <div class="media-video">
 
-        <div class="media-video">
+                <iframe
+                    class="vertical"
+                    loading="lazy"
+                    src="https://www.youtube-nocookie.com/embed/2mhacbWtmbc"
+                    title="Beauty Elegance - Relax e Benessere"
+                    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
 
-            <iframe
-                class="vertical"
-                loading="lazy"
-                src="https://www.youtube-nocookie.com/embed/2mhacbWtmbc"
-                title="Beauty Elegance - Relax e Benessere"
-                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowfullscreen>
-            </iframe>
+                <h3>Relax e Benessere</h3>
 
-            <h3>Relax e Benessere</h3>
-
-        </div>
-
-    </div>
-
-    <div class="media-gallery">
-
-        <!-- FOTO VISO -->
-
-        <div class="media-photo">
-
-            <img
-                src="https://i.ibb.co/dsbFXTtV/viso.webp"
-                alt="Trattamento viso e cura della pelle"
-                loading="lazy">
-
-            <h3>Benessere e Bellezza</h3>
+            </div>
 
         </div>
-
-        <!-- FOTO MANICURE -->
-
-        <div class="media-photo">
-
-            <img
-                src="https://i.ibb.co/bgHWRXh9/manicure.avif"
-                alt="Manicure e cura delle mani"
-                loading="lazy">
-
-            <h3>Cura delle mani</h3>
-
-        </div>
-
-        <!-- FOTO PEDICURE -->
-
-        <div class="media-photo">
-
-            <img
-                src="https://i.ibb.co/5hghk2rD/pedicure.jpg"
-                alt="Pedicure e cura dei piedi"
-                loading="lazy">
-
-            <h3>Benessere dei piedi</h3>
-
-        </div>
-
-    </div>
-
-</section>
-
 
         <div class="media-gallery">
-
-
-            <!-- FOTO VISO -->
 
             <div class="media-photo">
 
@@ -738,9 +657,6 @@
 
             </div>
 
-
-            <!-- FOTO MANICURE -->
-
             <div class="media-photo">
 
                 <img
@@ -748,23 +664,24 @@
                     alt="Manicure e cura delle mani"
                     loading="lazy">
 
-                <h3>Cura dei dettagli</h3>
+                <h3>Cura delle mani</h3>
 
             </div>
-            
+
             <div class="media-photo">
 
-                <img src="https://i.ibb.co/5hghk2rD/pedicure.jpg" alt="pedicure e cura dei piedi" loading="lazy">
+                <img
+                    src="https://i.ibb.co/5hghk2rD/pedicure.jpg"
+                    alt="Pedicure e cura dei piedi"
+                    loading="lazy">
 
-                <h3>Cura dei dettagli</h3>
+                <h3>Benessere dei piedi</h3>
 
             </div>
 
-
-        <a href="https://ibb.co/Qv3vkXPB"><img src="https://i.ibb.co/5hghk2rD/pedicure.jpg" alt="pedicure" border="0"></a>
+        </div>
 
     </section>
-
 
     <!-- CONTATTI -->
 
@@ -772,93 +689,77 @@
 
         <h2>Contattaci</h2>
 
-        <div class="contact-info">
+        <div class="contact-content">
 
             <p>
-                Vuoi maggiori informazioni sui nostri trattamenti?
-                Contattaci!
+                Per informazioni sui trattamenti e per conoscere
+                i nostri servizi, contattaci.
             </p>
 
             <p>
-                Email:
+                <strong>Email:</strong>
                 <a href="mailto:info@beautyelegance-demo.it">
                     info@beautyelegance-demo.it
                 </a>
             </p>
 
             <p>
-                Telefono:
+                <strong>Telefono:</strong>
                 <a href="tel:+390890001234">
                     +39 089 000 1234
                 </a>
             </p>
 
             <p>
-                Indirizzo: Via Roma 25, 84121 Salerno (SA)
-            </p>
-
-            <p>
-                <small>
-                    Contatti e indirizzo sono dati dimostrativi.
-                </small>
+                <strong>Indirizzo:</strong>
+                Via Roma 25, 84121 Salerno (SA)
             </p>
 
         </div>
 
     </section>
 
-
     <!-- FOOTER -->
 
     <footer>
-
         <p>
             &copy; 2026 Beauty Elegance - Tutti i diritti riservati.
         </p>
-
     </footer>
-
 
     <!-- PULSANTE TORNA SU -->
 
-    <button id="back-to-top" aria-label="Torna all'inizio">
+    <button id="backToTop" aria-label="Torna all'inizio">
         ↑
     </button>
-
 
     <!-- JAVASCRIPT -->
 
     <script>
 
-        const backToTop = document.getElementById("back-to-top");
+        // ELEMENTO PULSANTE TORNA SU
 
+        const backToTop = document.getElementById("backToTop");
 
-        // MOSTRA O NASCONDE IL PULSANTE
+        // MOSTRA O NASCONDE IL PULSANTE DURANTE LO SCROLL
 
         window.addEventListener("scroll", function() {
 
             if (window.scrollY > 300) {
-
                 backToTop.style.display = "block";
-
             } else {
-
                 backToTop.style.display = "none";
-
             }
 
         });
-
 
         // TORNA ALL'INIZIO DELLA PAGINA
 
         backToTop.addEventListener("click", function() {
 
             window.scrollTo({
-
                 top: 0,
                 behavior: "smooth"
-
             });
 
         });
