@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="it">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -11,8 +12,9 @@
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#765345">
 
-    <!-- Google Analytics 4 -->
+    <!-- GOOGLE ANALYTICS 4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-MFJK4JQ4HL"></script>
+
     <script>
         window.dataLayer = window.dataLayer || [];
 
@@ -25,7 +27,8 @@
     </script>
 
     <style>
-        /* RESET GENERALE */
+
+        /* RESET */
 
         * {
             margin: 0;
@@ -35,7 +38,7 @@
 
         html {
             scroll-behavior: smooth;
-            scroll-padding-top: 85px;
+            scroll-padding-top: 80px;
         }
 
         body {
@@ -81,10 +84,9 @@
 
         header p {
             margin-top: 5px;
-            font-size: 15px;
         }
 
-        /* MENU */
+        /* NAVIGAZIONE */
 
         nav {
             background-color: #493b35;
@@ -125,7 +127,7 @@
             max-width: 700px;
             margin: auto;
             border-radius: 15px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
         }
 
         /* PRESENTAZIONE */
@@ -172,7 +174,7 @@
             background-color: white;
             border-radius: 12px;
             overflow: hidden;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
             transition: transform 0.3s;
         }
 
@@ -209,7 +211,7 @@
             height: 280px;
             object-fit: cover;
             border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
             transition: transform 0.3s;
         }
 
@@ -217,7 +219,7 @@
             transform: scale(1.02);
         }
 
-        /* VIDEO GALLERIA */
+        /* VIDEO PROMOZIONALE */
 
         .video-container-vertical {
             max-width: 400px;
@@ -254,10 +256,11 @@
             background-color: white;
             padding: 15px;
             border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
         }
 
         .media-video iframe {
+            display: block;
             width: 100%;
             aspect-ratio: 16 / 9;
             border: none;
@@ -265,7 +268,6 @@
         }
 
         .media-video iframe.vertical {
-            display: block;
             max-width: 320px;
             margin: auto;
             aspect-ratio: 9 / 16;
@@ -287,7 +289,7 @@
             background-color: white;
             padding: 12px;
             border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
         }
 
         .media-photo img {
@@ -300,6 +302,8 @@
         .media-photo h3 {
             margin-top: 12px;
         }
+
+        /* CENTRA LA TERZA FOTO SU DESKTOP */
 
         @media (min-width: 501px) {
             .media-photo:last-child {
@@ -363,22 +367,24 @@
             cursor: pointer;
             display: none;
             z-index: 999;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
         }
 
         #backToTop:hover {
             background-color: #493b35;
         }
 
-        /* RESPONSIVE TABLET */
+        /* TABLET */
 
         @media (max-width: 900px) {
+
             .container {
                 grid-template-columns: repeat(2, 1fr);
             }
+
         }
 
-        /* RESPONSIVE MOBILE */
+        /* SMARTPHONE */
 
         @media (max-width: 500px) {
 
@@ -432,7 +438,9 @@
             .media-photo img {
                 height: 230px;
             }
+
         }
+
     </style>
 </head>
 
@@ -445,7 +453,7 @@
         <p>La bellezza incontra il benessere</p>
     </header>
 
-    <!-- MENU DI NAVIGAZIONE -->
+    <!-- MENU -->
 
     <nav>
         <ul>
@@ -460,14 +468,17 @@
     <!-- IMMAGINE PRINCIPALE -->
 
     <div class="hero" id="home">
+
         <img
             src="https://i.ibb.co/Rk8S6shw/sito.jpg"
             alt="Centro estetico Beauty Elegance">
+
     </div>
 
     <!-- PRESENTAZIONE -->
 
     <section class="intro">
+
         <h2>Benvenuti in Beauty Elegance</h2>
 
         <p>
@@ -484,6 +495,7 @@
         <a href="#trattamenti" class="main-button">
             Scopri i trattamenti
         </a>
+
     </section>
 
     <!-- TRATTAMENTI -->
@@ -500,66 +512,87 @@
         <div class="container">
 
             <div class="card">
+
                 <img
                     src="https://i.ibb.co/PsB94sSG/viso.webp"
                     alt="Trattamento estetico viso"
                     loading="lazy">
 
                 <div class="card-content">
+
                     <h3>Trattamenti Viso</h3>
+
                     <p>
                         Percorsi dedicati alla cura della pelle
                         e alla luminosità del viso.
                     </p>
+
                 </div>
+
             </div>
 
             <div class="card">
+
                 <img
                     src="https://i.ibb.co/rf1mLf4J/corpo.jpg"
                     alt="Trattamento estetico corpo"
                     loading="lazy">
 
                 <div class="card-content">
+
                     <h3>Trattamenti Corpo</h3>
+
                     <p>
                         Momenti di relax e benessere dedicati
                         alla cura del corpo.
                     </p>
+
                 </div>
+
             </div>
 
             <div class="card">
+
                 <img
                     src="https://i.ibb.co/vxrJbwg5/manicure.avif"
                     alt="Manicure e cura delle mani"
                     loading="lazy">
 
                 <div class="card-content">
+
                     <h3>Manicure</h3>
+
                     <p>
                         Cura delle mani e delle unghie
                         per un risultato elegante.
                     </p>
+
                 </div>
+
             </div>
 
             <div class="card">
+
                 <img
                     src="https://i.ibb.co/5hghk2rD/pedicure.jpg"
                     alt="Pedicure e cura dei piedi"
                     loading="lazy">
 
                 <div class="card-content">
+
                     <h3>Pedicure</h3>
+
                     <p>
                         Trattamenti dedicati alla cura
                         e al benessere dei piedi.
                     </p>
+
                 </div>
+
             </div>
 
         </div>
+
     </section>
 
     <!-- GALLERIA -->
@@ -604,7 +637,7 @@
                 src="https://www.youtube-nocookie.com/embed/0oYd20TeBnc"
                 title="Video promozionale Beauty Elegance"
                 loading="lazy"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerpolicy="strict-origin-when-cross-origin"
                 allowfullscreen>
             </iframe>
@@ -623,6 +656,8 @@
             Scopri i nostri trattamenti e lasciati ispirare
             dal mondo Beauty Elegance.
         </p>
+
+        <!-- VIDEO -->
 
         <div class="media-video-container">
 
@@ -643,6 +678,8 @@
             </div>
 
         </div>
+
+        <!-- FOTOGRAFIE -->
 
         <div class="media-gallery">
 
@@ -698,6 +735,7 @@
 
             <p>
                 <strong>Email:</strong>
+
                 <a href="mailto:info@beautyelegance-demo.it">
                     info@beautyelegance-demo.it
                 </a>
@@ -705,6 +743,7 @@
 
             <p>
                 <strong>Telefono:</strong>
+
                 <a href="tel:+390890001234">
                     +39 089 000 1234
                 </a>
@@ -722,38 +761,49 @@
     <!-- FOOTER -->
 
     <footer>
+
         <p>
             &copy; 2026 Beauty Elegance - Tutti i diritti riservati.
         </p>
+
     </footer>
 
     <!-- PULSANTE TORNA SU -->
 
-    <button id="backToTop" aria-label="Torna all'inizio">
+    <button
+        id="backToTop"
+        aria-label="Torna all'inizio"
+        title="Torna all'inizio">
+
         ↑
+
     </button>
 
     <!-- JAVASCRIPT -->
 
     <script>
 
-        // ELEMENTO PULSANTE TORNA SU
+        // Selezione del pulsante
 
         const backToTop = document.getElementById("backToTop");
 
-        // MOSTRA O NASCONDE IL PULSANTE DURANTE LO SCROLL
+        // Controllo dello scorrimento della pagina
 
         window.addEventListener("scroll", function() {
 
             if (window.scrollY > 300) {
+
                 backToTop.style.display = "block";
+
             } else {
+
                 backToTop.style.display = "none";
+
             }
 
         });
 
-        // TORNA ALL'INIZIO DELLA PAGINA
+        // Ritorno all'inizio della pagina
 
         backToTop.addEventListener("click", function() {
 
